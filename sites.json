@@ -117,6 +117,15 @@
     "placeholder": false
   },
   {
+    "key": "wu-junmin-geju",
+    "name": "吳俊民命理格局研究",
+    "intro": "依吳俊民《命理新論》上中下三集排盤與自動判定八字格局（正格、專旺、從格、化氣、兩神成象與傳統雜格參考）",
+    "url": "https://regulusab.github.io/wu-junmin-geju/",
+    "color": "#355c7d",
+    "icon": "icons/wu-junmin-geju.png",
+    "placeholder": false
+  },
+  {
     "key": "ironplate",
     "name": "鐵板取數研究站",
     "url": "https://ironplate-methods-research.pages.dev",
